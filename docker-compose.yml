@@ -1,0 +1,13 @@
+version: "3.9" 
+
+services: 
+  postgres: 
+    image: postgres:16 
+    container_name: authservice2024328_postgres 
+    restart: always 
+    environment: 
+      POSTGRES_DB: KinalSports2024328
+      POSTGRES_USER: csican 
+      POSTGRES_PASSWORD: sican_he4 
+    ports: 
+      - "5435:5432"
